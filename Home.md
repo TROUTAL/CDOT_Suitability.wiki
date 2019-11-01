@@ -1,3 +1,1 @@
-Welcome to the CDOT_Suitability wiki!
-
-What's happening Beeeeeeeeerrrrrrrrrrrrrrnnnnns
+Wikipage for CDOT Suitability analysis. 
